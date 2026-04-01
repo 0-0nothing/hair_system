@@ -1,0 +1,18 @@
+[
+  {
+    "question": "How often do you experience hair fall?",
+    "options": [
+      {"text": "Rarely", "score": 5},
+      {"text": "Sometimes", "score": 10},
+      {"text": "Often", "score": 20}
+    ]
+  },
+  {
+    "question": "How is your scalp condition?",
+    "options": [
+      {"text": "Clean", "score": 5},
+      {"text": "Oily/Dry", "score": 15},
+      {"text": "Dandruff/Itchy", "score": 25}
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "scalp_issue": {
+    "daily": ["Drink enough water", "Avoid scratching scalp"],
+    "weekly": ["Use neem rinse", "Clean scalp properly"],
+    "notes": ["Avoid heavy oil buildup"]
+  },
+  "damage": {
+    "daily": ["Eat protein (eggs/dal)", "Avoid heat"],
+    "weekly": ["Apply curd/egg mask", "Trim ends"],
+    "notes": ["Handle hair gently"]
+  },
+  "growth": {
+    "daily": ["Protein + sleep", "Hydration"],
+    "weekly": ["Oil massage", "Onion juice optional"],
+    "notes": ["Focus on consistency"]
+  },
+  "hair_loss": {
+    "daily": ["High protein diet", "Stress control"],
+    "weekly": ["Massage scalp", "Check nutrition"],
+    "notes": ["Consider medical advice if severe"]
+  }
+}
